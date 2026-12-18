@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basic Cloud Deployment | R Balaji Setty</title>
+  <meta name="description" content="Static site deployed to the cloud as part of MCA Task 2.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="tag">MCA · Task 2</p>
+    <h1>Basic Cloud Deployment</h1>
+    <p class="sub">A small static site deployed on a public cloud host.</p>
+    <button id="themeBtn" aria-label="Toggle theme">Toggle theme</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About this project</h2>
+      <p>This site demonstrates deploying a static web application to a cloud platform (GitHub Pages, with Netlify/Vercel as alternatives) with automated deployment on every push.</p>
+    </section>
+
+    <section class="card">
+      <h2>Student details</h2>
+      <ul>
+        <li><strong>Name:</strong> R Balaji Setty</li>
+        <li><strong>Seat No.:</strong> 4VV25MC073</li>
+        <li><strong>College:</strong> Vidyavardhaka College of Engineering, Mysuru</li>
+        <li><strong>Department:</strong> Computer Applications (MCA)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Deployment pipeline</h2>
+      <ol>
+        <li>Write code locally</li>
+        <li>Push to GitHub</li>
+        <li>GitHub Actions builds and publishes</li>
+        <li>Site is live over HTTPS</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Live status check</h2>
+      <p id="status">Checking…</p>
+      <p>Page loaded at: <span id="time"></span></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> R Balaji Setty · VVCE Mysuru</footer>
+  <script src="script.js"></script>
+</body>
+</html>
